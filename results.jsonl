@@ -1455,3 +1455,16 @@
 {"day":"2026-12-14","rule":"korea","h":1,"n":5,"gross":-3.223,"net":-3.423,"btc":null,"vs_btc":null,"missing":["KRW-MON","KRW-AVAX","KRW-ETC","KRW-ENS","KRW-LINK","KRW-MMT","KRW-ADA"],"scored_at":"2026-12-15T19:30:30+00:00"}
 {"day":"2026-12-14","rule":"random","h":1,"n":5,"gross":-3.616,"net":-3.816,"btc":null,"vs_btc":null,"missing":["KRW-DOGE","KRW-IOTX","KRW-ARB","KRW-DOOD","KRW-CFX","KRW-CARV","KRW-ERA"],"scored_at":"2026-12-15T19:30:30+00:00"}
 {"day":"2026-12-14","rule":"eqw","h":1,"n":36,"gross":-2.7,"net":-2.9,"btc":null,"vs_btc":null,"missing":["KRW-BTC","KRW-ETH","KRW-CFX","KRW-MIRA","KRW-DATA","KRW-EGLD","KRW-KAIA","KRW-EUL","KRW-EDGE","KRW-ENA","KRW-BIRB","KRW-FF","KRW-NEAR","KRW-KITE","KRW-MON","KRW-GMT","KRW-CKB","KRW-ARK","KRW-ADA","KRW-DOGE","KRW-MPLX","KRW-CRO","KRW-IOTX","KRW-ERA","KRW-ENS","KRW-AXIS","KRW-BARD","KRW-AXL","KRW-ETC","KRW-ELSA","KRW-ALGO","KRW-HYPE","KRW-META2","KRW-AHT","KRW-CAP","KRW-CARV","KRW-LINK","KRW-NEWT","KRW-ARB","KRW-CP","KRW-BABY","KRW-FLOCK","KRW-AVAX","KRW-GAME2","KRW-CASHCAT","KRW-KAVA","KRW-IRYS","KRW-MMT","KRW-HBAR","KRW-DOOD","KRW-CT","KRW-BERA","KRW-0G","KRW-LA"],"scored_at":"2026-12-15T19:30:30+00:00"}
+{"day":"2026-12-03","rule":"btc","h":7,"n":1,"gross":-24.773,"net":-24.973,"btc":-24.773,"vs_btc":-0.2,"missing":[],"scored_at":"2026-12-16T11:43:55+00:00"}
+{"day":"2026-12-04","rule":"btc","h":7,"n":1,"gross":-16.314,"net":-16.514,"btc":-16.314,"vs_btc":-0.2,"missing":[],"scored_at":"2026-12-16T11:43:55+00:00"}
+{"day":"2026-12-05","rule":"btc","h":7,"n":1,"gross":-2.987,"net":-3.187,"btc":-2.987,"vs_btc":-0.2,"missing":[],"scored_at":"2026-12-16T11:43:55+00:00"}
+{"day":"2026-12-06","rule":"btc","h":7,"n":1,"gross":0.19,"net":-0.01,"btc":0.19,"vs_btc":-0.2,"missing":[],"scored_at":"2026-12-16T11:43:55+00:00"}
+{"day":"2026-12-07","rule":"btc","h":7,"n":1,"gross":-7.587,"net":-7.787,"btc":-7.587,"vs_btc":-0.2,"missing":[],"scored_at":"2026-12-16T11:43:55+00:00"}
+{"day":"2026-12-08","rule":"btc","h":7,"n":1,"gross":-6.062,"net":-6.262,"btc":-6.062,"vs_btc":-0.2,"missing":[],"scored_at":"2026-12-16T11:43:55+00:00"}
+{"day":"2026-12-09","rule":"btc","h":1,"n":1,"gross":-7.905,"net":-8.105,"btc":-7.905,"vs_btc":-0.2,"missing":[],"scored_at":"2026-12-16T11:43:55+00:00"}
+{"day":"2026-12-09","rule":"btc","h":7,"n":1,"gross":-7.905,"net":-8.105,"btc":-7.905,"vs_btc":-0.2,"missing":[],"scored_at":"2026-12-16T11:43:55+00:00"}
+{"day":"2026-12-10","rule":"btc","h":1,"n":1,"gross":-7.95,"net":-8.15,"btc":-7.95,"vs_btc":-0.2,"missing":[],"scored_at":"2026-12-16T11:43:55+00:00"}
+{"day":"2026-12-11","rule":"btc","h":1,"n":1,"gross":-3.104,"net":-3.304,"btc":-3.104,"vs_btc":-0.2,"missing":[],"scored_at":"2026-12-16T11:43:55+00:00"}
+{"day":"2026-12-12","rule":"btc","h":1,"n":1,"gross":-7.417,"net":-7.617,"btc":-7.417,"vs_btc":-0.2,"missing":[],"scored_at":"2026-12-16T11:43:55+00:00"}
+{"day":"2026-12-13","rule":"btc","h":1,"n":1,"gross":-6.71,"net":-6.91,"btc":-6.71,"vs_btc":-0.2,"missing":[],"scored_at":"2026-12-16T11:43:55+00:00"}
+{"day":"2026-12-14","rule":"btc","h":1,"n":1,"gross":-4.771,"net":-4.971,"btc":-4.771,"vs_btc":-0.2,"missing":[],"scored_at":"2026-12-16T11:43:55+00:00"}
